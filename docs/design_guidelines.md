@@ -5,7 +5,9 @@
 
 Please read these guidelines carefully to avoid rework. The goal is to create high-quality icons that represent their apps, even if it means redesigning from scratch. Prioritize quality over exact reproduction, and make it pixel-perfect.
 
-The contributors who laid the foundations: [GrabsterTV](https://github.com/Grabstertv) and [Chefski](https://github.com/Chefski).
+To add icons, you should be able to create an SVG in a vector graphics editor, open a PR on GitHub, and follow this design guidelines. You can add up to 5 new icons per PR until you're able to create flawless icons.
+
+[Contributing icons](https://github.com/LawnchairLauncher/lawnicons/blob/develop/CONTRIBUTING.md#contributing-icons) • [Lawnicons dashboard](https://lawnicons-requests.vercel.app/)
 
 ## Naming
 
@@ -30,10 +32,12 @@ Repeat the app name, using `a–z`, `0–9`, and `_` for spaces. Insert `_` befo
 
 ## Fundamentals
 
-The best way to learn the design guidelines is to read them through once, then refer back to each point as you work on each icon.
-
 > [!TIP]
 > [View on YouTube](https://youtu.be/XO-5IwowonQ)
+
+The best way to learn the design guidelines is to read them through once, then refer back to each point as you work on each icon.
+
+The contributors who laid the foundations: [GrabsterTV](https://github.com/Grabstertv) and [Chefski](https://github.com/Chefski).
 
 ### 1 Canvas
 
@@ -146,6 +150,14 @@ Tips: cut lines around the badge, place it in the lower right corner when possib
 <img src="images/special-cases-4-minimal-generic-icons.png" alt="4 Minimal icons" height="200" />
 
 Minimal generic icons need distinctive features to aid recognition.
+
+## Icon reviews
+
+1. The review bot gives feedback on most of the common issues, and you'll need to check [the rest](images/common-issues-to-fix.png) yourself. Please fix all issues.
+2. Once the bot has nothing left to flag, a maintainer will give you a list of the unfixed issue numbers and assess the overall quality.
+3. Icons get added to Lawnicons when all issues are resolved. PRs with long-ignored issues are closed automatically.
+
+Strict reviews keep icon quality high and save time for everyone involved. To review other people's icons, you should be able to create at least 20 random icons flawlessly in one go.
 
 ## Review bot specs
 
